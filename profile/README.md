@@ -30,11 +30,11 @@ The MUTAV protocol is organized across different repositories, covering the Sola
 | Repo | What it is | State |
 |------|------------|-------|
 | [mutav-protocol-solana](https://github.com/mutav-finance/mutav-protocol-solana) | The reserve program on Solana. | Deployed on devnet, pre-external-audit |
-| [mutav-app](https://github.com/mutav-finance/mutav-app) | The platform: the agency and operator apps plus the MUTAV API. | Deployed, pre-launch (app, admin) |
-| [mutav-stellar](https://github.com/mutav-finance/mutav-stellar) | Soroban reserve contract and TypeScript SDK, built in the NearX acceleration program. | Proof of concept |
+| mutav-app (private) | The platform: the agency and operator apps plus the MUTAV API. | Deployed, pre-launch (app, admin) |
+| mutav-stellar (private) | Soroban reserve contract and TypeScript SDK, built in the NearX acceleration program. | Proof of concept |
 | [mutav-pulse](https://github.com/mutav-finance/mutav-pulse) | Reserve vault on Stellar, gated by required coverage, built for the Stellar Pulso hackathon. | Proof of concept (hackathon) |
 
-[mutav-fund](https://github.com/mutav-finance/mutav-fund) is retired.
+mutav-fund is retired.
 
 ## Team
 - **[draaujpeg](https://github.com/draaujpeg)**, Cofounder and CEO. Five years building blockchain products and the brands around them; grew up in a family with 30+ years in Brazilian real estate.
